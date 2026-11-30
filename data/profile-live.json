@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-11-29T20:55:24.750Z",
-  "timestamp": 1795985724750,
+  "lastUpdated": "2026-11-30T02:18:15.208Z",
+  "timestamp": 1796005095209,
   "steam": {
     "steamID64": "76561199103695244",
     "steamID": "Heck_43",
-    "onlineState": "online",
-    "stateMessage": "Online",
+    "onlineState": "offline",
+    "stateMessage": "Currently Offline",
     "currentGame": null,
     "avatar": "media/steam-avatar.jpg",
     "memberSince": "November 2, 2020",
@@ -14,6 +14,14 @@
     "gamesCount": "135+",
     "badgesCount": 17,
     "recentGames": [
+      {
+        "name": "S.T.A.L.K.E.R.: Call of Pripyat",
+        "appId": "41700",
+        "link": "https://steamcommunity.com/app/41700",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/41700/capsule_184x69.jpg?t=1747756035",
+        "hours": "0.2 ч",
+        "sub": "запуск: Nov 29"
+      },
       {
         "name": "Resident Evil 5",
         "appId": "21690",
@@ -29,14 +37,6 @@
         "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/581320/a528a5c27d1a8eb3068dea3a10397e11b21ccbe6/capsule_184x69.jpg?t=1791994390",
         "hours": "10.3 ч",
         "sub": "запуск: Nov 28"
-      },
-      {
-        "name": "Casualties: Unknown",
-        "appId": "4576490",
-        "link": "https://steamcommunity.com/app/4576490",
-        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4576490/4bd0ac964ae0f701937990ca144a08cd36e74f9e/capsule_184x69.jpg?t=1794232782",
-        "hours": "7.3 ч",
-        "sub": "запуск: Nov 25"
       },
       {
         "name": "Far Cry 6",
