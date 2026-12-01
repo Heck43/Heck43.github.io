@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-01T00:22:42.231Z",
-  "timestamp": 1796084562231,
+  "lastUpdated": "2026-12-01T16:17:34.490Z",
+  "timestamp": 1796141854490,
   "steam": {
     "steamID64": "76561199103695244",
     "steamID": "Heck_43",
@@ -14,6 +14,14 @@
     "gamesCount": "135+",
     "badgesCount": 17,
     "recentGames": [
+      {
+        "name": "Mouse X",
+        "appId": "4255580",
+        "link": "https://steamcommunity.com/app/4255580",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4255580/ff6ae8747fb300156077cbd41b349baa6a1eab86/capsule_184x69.jpg?t=1784570068",
+        "hours": "1.6 ч",
+        "sub": "запуск: Dec 1"
+      },
       {
         "name": "S.T.A.L.K.E.R.: Call of Pripyat",
         "appId": "41700",
@@ -31,14 +39,6 @@
         "sub": "запуск: Nov 30"
       },
       {
-        "name": "BOYKISSER IS COMING",
-        "appId": "5101080",
-        "link": "https://steamcommunity.com/app/5101080",
-        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5101080/1172010344a07c41f264541b49e3cb264408a6ca/capsule_184x69.jpg?t=1791547473",
-        "hours": "1.8 ч",
-        "sub": "запуск: Nov 29"
-      },
-      {
         "name": "Far Cry 6",
         "appId": "2369390",
         "link": "https://steamcommunity.com/app/2369390",
@@ -49,7 +49,7 @@
     ]
   },
   "github": {
-    "public_repos": 27,
+    "public_repos": 28,
     "followers": 1,
     "created_at": "2023-02-23T07:34:27Z",
     "avatar_url": "https://avatars.githubusercontent.com/u/126146783?v=4"
