@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-02T13:56:03.821Z",
-  "timestamp": 1796219763822,
+  "lastUpdated": "2026-12-03T16:10:43.963Z",
+  "timestamp": 1796314243963,
   "steam": {
     "steamID64": "76561199103695244",
     "steamID": "Heck_43",
-    "onlineState": "offline",
-    "stateMessage": "Currently Offline",
+    "onlineState": "online",
+    "stateMessage": "Online",
     "currentGame": null,
     "avatar": "media/steam-avatar.jpg",
     "memberSince": "November 2, 2020",
