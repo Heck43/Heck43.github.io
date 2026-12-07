@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>heck43 — heck43.xyz</title>
+  <title>heck43 | heck43.xyz</title>
   <meta name="description" content="Личный сайт-портфолио heck43">
   
   <!-- CSS Files from Original Dump -->
@@ -65,9 +65,9 @@
                 <textPath href="#circle" id="ring-text" textLength="550" lengthAdjust="spacing">heck43 · &lt;3 · heck43 · :3 · heck43 · &lt;3 · heck43 · :3 · </textPath>
               </text>
             </svg>
-            <div class="mw-avatar" id="avatar" role="button" tabindex="0" title="Нажми, чтобы сменить аватарку :3" aria-label="Случайная аватарка heck43">
-              <img src="media/avatars/avatar-hoodie.png" alt="heck43" width="512" height="512">
-            </div>
+            <button type="button" class="mw-avatar" id="avatar" title="Нажми, чтобы сменить аватарку :3" aria-label="Случайная аватарка heck43">
+              <img src="media/avatars/avatar-hoodie.png" alt="heck43" width="512" height="512" fetchpriority="high">
+            </button>
             <button type="button" class="mw-sticker" id="btn-sticker" title="Сменить аватарку :3">:3</button>
           </div>
         </div>
@@ -75,7 +75,7 @@
         <!-- Hero Text & Controls (Right on Desktop) -->
         <div class="mw-hero-text">
           <h1 class="mw-name mw-in mw-in-1" aria-label="heck43 :3">
-            <span class="mw-boykisser" id="hero-boykisser" role="button" tabindex="0" aria-label="Бойкисер :3" title="Ты любишь целовать мальчиков, да? :3">
+            <button type="button" class="mw-boykisser" id="hero-boykisser" aria-label="Бойкисер :3" title="Ты любишь целовать мальчиков, да? :3">
               <span class="mw-boykisser-hearts" aria-hidden="true">
                 <svg class="bk-hearts-svg" viewBox="0 0 100 60" width="60" height="36" xmlns="http://www.w3.org/2000/svg">
                   <path class="bk-heart bk-heart-1" d="M15 16 C15 12 18 10 22 10 C25 10 27 11 28 14 C29 11 31 10 34 10 C38 10 41 12 41 16 C41 21 35 27 28 32 C21 27 15 21 15 16 Z" fill="#f43f5e"/>
@@ -86,7 +86,7 @@
                 <source srcset="media/boykisser-dance.webp" type="image/webp">
                 <img class="mw-boykisser-gif" src="media/boykisser-dance.gif" alt="Бойкисер :3" width="58" height="53">
               </picture>
-            </span>
+            </button>
             <span class="mw-letter" aria-hidden="true">h</span>
             <span class="mw-letter" aria-hidden="true">e</span>
             <span class="mw-letter" aria-hidden="true">c</span>
@@ -112,7 +112,7 @@
                   <b id="player-title">ALL THE TIME</b>
                   <span id="player-artist">Femtanyl</span>
                 </div>
-                <div class="mw-music-bar" id="progress-bar" role="slider" tabindex="0">
+                <div class="mw-music-bar" id="progress-bar" role="slider" tabindex="0" aria-label="Прогресс трека" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
                   <span id="progress-fill" style="width:0%"></span>
                 </div>
                 <div class="mw-music-times">
@@ -127,8 +127,8 @@
                   </svg>
                   <span>Текст</span>
                 </button>
-                <button type="button" class="mw-music-play" id="btn-play">
-                  <svg viewBox="0 0 24 24" fill="currentColor">
+                <button type="button" class="mw-music-play" id="btn-play" aria-label="Воспроизвести / Пауза">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M8 5v14l11-7z"/>
                   </svg>
                 </button>
@@ -145,7 +145,7 @@
               <ul class="mw-music-list" id="playlist">
                 <li>
                   <button type="button">
-                    <span class="mw-music-cover"><img src="https://s6.iimage.su/s/25/th_g8MNoUYxYcEjpzY3FHFpbIny4mOZwUBvbnIzIjKVb.jpg" alt=""></span>
+                    <span class="mw-music-cover"><img src="https://s6.iimage.su/s/25/th_g8MNoUYxYcEjpzY3FHFpbIny4mOZwUBvbnIzIjKVb.jpg" alt="" width="40" height="40"></span>
                     <span class="mw-music-row"><b>E621</b><span>denks</span></span>
                     <span class="mw-music-dur">3:57</span>
                   </button>
@@ -552,7 +552,7 @@
         </section>
 
         <!-- Row 3: Friends Card (span 5) -->
-        <section class="mw-card mw-c-friends" id="friends-card" role="button" tabindex="0" aria-label="Открыть список друзей">
+        <section class="mw-card mw-c-friends" id="friends-card">
           <div class="mw-card-head">
             <span class="mw-card-label" data-i18n="friendsLabel">Друзья</span>
             <span class="mw-card-meta">Mutuals &amp; Mates</span>

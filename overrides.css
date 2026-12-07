@@ -162,6 +162,16 @@ html, body { width: 100%; overflow-x: clip; }
   overflow: hidden;
   position: relative;
   z-index: 1;
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+.mw-avatar:focus-visible {
+  outline: 2px solid #9ef4ff;
+  outline-offset: 4px;
 }
 .mw-avatar img,
 .mw-avatar video {
@@ -1544,10 +1554,18 @@ html, body { width: 100%; overflow-x: clip; }
   border: 1px solid rgba(255, 255, 255, 0.3);
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
   cursor: pointer;
-  outline: none;
   padding: 0;
   transition: transform .15s ease, background .15s ease, border-color .15s ease;
   z-index: 2;
+}
+.mw-ytm-play-state-icon::after {
+  content: '';
+  position: absolute;
+  inset: -8px;
+}
+.mw-ytm-play-state-icon:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
 }
 .mw-ytm-play-state-icon:hover {
   transform: scale(1.15);
@@ -2566,6 +2584,11 @@ html, body { width: 100%; overflow-x: clip; }
   transform: translateY(-2px);
   border-radius: 12px;
   transition: transform 0.25s ease;
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: inherit;
 }
 
 .mw-boykisser:focus-visible {
@@ -2642,6 +2665,15 @@ html, body { width: 100%; overflow-x: clip; }
   50% { transform: scale(1.28) rotate(7deg); }
   75% { transform: scale(1.06) rotate(-3deg); }
   100% { transform: scale(1) rotate(0deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 

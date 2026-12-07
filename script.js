@@ -6,7 +6,7 @@
 (function() {
   'use strict';
   
-  // ========== I18N ==========
+  // Translations (RU / EN)
   const I18N = {
     ru: {
       play: 'Играть',
@@ -136,8 +136,7 @@
     }
   };
   
-  // ========== MUSIC CONFIGURATION ==========
-  // ========== MUSIC CONFIGURATION ==========
+  // Music configuration
   const DEFAULT_TRACKS = [
   {
     "id": "femtanyl-all-the-time",
@@ -1366,7 +1365,7 @@
   }
 ];
 
-  // ========== STATE ==========
+  // App state
   const state = {
     lang: localStorage.getItem('metawka_lang') || 'ru',
     currentTrack: 0,
@@ -1376,7 +1375,7 @@
     tracks: DEFAULT_TRACKS
   };
   
-  // ========== DOM CACHE ==========
+  // DOM cache
   const audio = document.getElementById('audio-element');
   const btnPlay = document.getElementById('btn-play');
   const btnPlaylist = document.getElementById('btn-playlist');
@@ -1412,7 +1411,7 @@
   let toastTimer = null;
   let toastExitTimer = null;
   
-  // ========== UTILITY ==========
+  // Utilities
   function formatTime(seconds) {
     const mins = Math.floor(seconds / 60);
     const secs = Math.floor(seconds % 60);
@@ -1441,7 +1440,7 @@
     }, 360);
   }
   
-  // ========== LANGUAGE ==========
+  // Language switching
   function setLanguage(lang) {
     state.lang = lang;
     localStorage.setItem('metawka_lang', lang);
@@ -1478,7 +1477,7 @@
     }
   }
   
-  // ========== AUDIO PLAYER ENGINE ==========
+  // Audio player engine
   function renderPlaylist() {
     if (!playlistList) return;
     playlistList.innerHTML = state.tracks.map((t, idx) => `
@@ -1776,7 +1775,7 @@
     }
   }
   
-  // ========== CLOCK ==========
+  // Live Moscow clock
   function updateClock() {
     const now = new Date();
     try {
@@ -1796,7 +1795,7 @@
     }
   }
   
-  // ========== RANDOM AVATAR ENGINE ==========
+  // Random avatar engine
   const AVATARS_LIST = [
     { type: 'image', src: 'media/avatars/avatar-hoodie.png', alt: 'heck43 hoodie' },
     { type: 'image', src: 'media/avatars/avatar-box.webp', alt: 'heck43 in box' },
@@ -1863,7 +1862,7 @@
     }
   }
 
-  // ========== 3D AVATAR ==========
+  // 3D avatar tilt
   function setupAvatarTilt() {
     const avatarStage = document.querySelector('.mw-avatar-stage');
     const avatar = document.querySelector('.mw-avatar');
@@ -1890,7 +1889,7 @@
     });
   }
 
-  // ========== AUDIO REACTIVE AVATAR WAVES ==========
+  // Audio reactive avatar waves
   const TRACK_BPMS = {
     'femtanyl-all-the-time': 170,
     'femm-down-down-down-down': 128,
@@ -1968,7 +1967,7 @@
     }
   }
   
-  // ========== EVENTS ==========
+  // Event listeners
   function initEvents() {
     // Audio
     if (btnPlay) btnPlay.addEventListener('click', togglePlay);
@@ -2129,9 +2128,7 @@
       });
     });
 
-    // =========================================================================
-    // FRIENDS MODAL: PHOTO 1 (2-COL LIST) & PHOTO 2 (DETAIL VIEW WITH TILTED ARTS)
-    // =========================================================================
+    // Friends view data and detail switcher
     const FRIENDS_DATA = [
       {
         id: 'astartes',
@@ -2172,7 +2169,7 @@
         accent: '#38bdf8',
         short: 'Самый лучший и приятный друг, с которым дружим столько лет ^W^',
         status: '',
-        bio: 'Самый лучший и приятный друг, которого я встречал! Несмотря на все трудности и прошедшие годы, мы всё так же остаёмся неразлучными бро и дружим до самого конца. А то, что у нас куча общих увлечений, игр и тем для разговоров — это отдельный кайф и бесконечный угар в войсе ^W^ Настоящий тиммейт, с которым всегда уютно, весело и никогда не бывает скучно!',
+        bio: 'Самый лучший и приятный друг, которого я встречал! Несмотря на все трудности и прошедшие годы, мы всё так же остаёмся неразлучными бро и дружим до самого конца. А то, что у нас куча общих увлечений, игр и тем для разговоров, это отдельный кайф и бесконечный угар в войсе ^W^ Настоящий тиммейт, с которым всегда уютно, весело и никогда не бывает скучно!',
         games: ['Escape from Tarkov', 'War Thunder', 'Roblox [Deadline]'],
         tools: [],
         quote: '««аморальная шутка» респект :P»',
@@ -2695,7 +2692,7 @@
     });
   }
 
-  // ========== STEAM INTEGRATION (Profile: heck1337) ==========
+  // Steam integration (heck1337)
   const STEAM_CONFIG = {
     profileId: 'heck1337',
     steamId64: '76561199103695244',
@@ -2938,7 +2935,7 @@
     });
   }
 
-  // ========== YOUTUBE MUSIC REAL-TIME TRACKING ==========
+  // YouTube Music real-time tracking
   let ytmTrackState = {
     title: 'ALL THE TIME',
     artist: 'Femtanyl',
@@ -3214,7 +3211,7 @@
     });
   }
   
-  // ========== INIT ==========
+  // Initialization
   function init() {
     // Set initial language
     setLanguage(state.lang);
@@ -3271,7 +3268,7 @@
     };
   }
 
-  // ========== GITHUB INTEGRATION (Profile: Heck43) ==========
+  // GitHub integration (Heck43)
   const GITHUB_CONFIG = {
     username: 'Heck43',
     url: 'https://github.com/Heck43',
