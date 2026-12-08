@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-08T11:12:01.887Z",
-  "timestamp": 1796728321887,
+  "lastUpdated": "2026-12-08T22:21:25.972Z",
+  "timestamp": 1796768485972,
   "steam": {
     "steamID64": "76561199103695244",
     "steamID": "Heck_43",
-    "onlineState": "offline",
-    "stateMessage": "Currently Offline",
+    "onlineState": "online",
+    "stateMessage": "Online",
     "currentGame": null,
     "avatar": "media/steam-avatar.jpg",
     "memberSince": "November 2, 2020",
@@ -19,8 +19,16 @@
         "appId": "9450",
         "link": "https://steamcommunity.com/app/9450",
         "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/9450/capsule_184x69.jpg?t=1763648811",
-        "hours": "0.7 ч",
-        "sub": "запуск: Dec 7"
+        "hours": "0.8 ч",
+        "sub": "запуск: Dec 8"
+      },
+      {
+        "name": "Mouse X",
+        "appId": "4255580",
+        "link": "https://steamcommunity.com/app/4255580",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4255580/ff6ae8747fb300156077cbd41b349baa6a1eab86/capsule_184x69.jpg?t=1796413907",
+        "hours": "1.6 ч",
+        "sub": "запуск: Dec 8"
       },
       {
         "name": "Insurgency: Sandstorm",
@@ -28,14 +36,6 @@
         "link": "https://steamcommunity.com/app/581320",
         "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/581320/a528a5c27d1a8eb3068dea3a10397e11b21ccbe6/capsule_184x69.jpg?t=1791994390",
         "hours": "10.4 ч",
-        "sub": "запуск: Dec 6"
-      },
-      {
-        "name": "S.T.A.L.K.E.R.: Call of Pripyat",
-        "appId": "41700",
-        "link": "https://steamcommunity.com/app/41700",
-        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/41700/capsule_184x69.jpg?t=1747756035",
-        "hours": "4.5 ч",
         "sub": "запуск: Dec 6"
       },
       {
