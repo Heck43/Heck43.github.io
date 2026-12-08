@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T00:35:47.456Z",
-  "timestamp": 1796690147457,
+  "lastUpdated": "2026-12-08T11:12:01.887Z",
+  "timestamp": 1796728321887,
   "steam": {
     "steamID64": "76561199103695244",
     "steamID": "Heck_43",
@@ -18,7 +18,7 @@
         "name": "Warhammer 40,000: Dawn of War - Soulstorm",
         "appId": "9450",
         "link": "https://steamcommunity.com/app/9450",
-        "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/9450/capsule_184x69.jpg?t=1763648811",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/9450/capsule_184x69.jpg?t=1763648811",
         "hours": "0.7 ч",
         "sub": "запуск: Dec 7"
       },
@@ -26,7 +26,7 @@
         "name": "Insurgency: Sandstorm",
         "appId": "581320",
         "link": "https://steamcommunity.com/app/581320",
-        "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/581320/a528a5c27d1a8eb3068dea3a10397e11b21ccbe6/capsule_184x69.jpg?t=1791994390",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/581320/a528a5c27d1a8eb3068dea3a10397e11b21ccbe6/capsule_184x69.jpg?t=1791994390",
         "hours": "10.4 ч",
         "sub": "запуск: Dec 6"
       },
@@ -34,7 +34,7 @@
         "name": "S.T.A.L.K.E.R.: Call of Pripyat",
         "appId": "41700",
         "link": "https://steamcommunity.com/app/41700",
-        "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/41700/capsule_184x69.jpg?t=1747756035",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/41700/capsule_184x69.jpg?t=1747756035",
         "hours": "4.5 ч",
         "sub": "запуск: Dec 6"
       },
