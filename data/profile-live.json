@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-09T06:50:11.935Z",
-  "timestamp": 1796799011935,
+  "lastUpdated": "2026-12-09T21:48:19.366Z",
+  "timestamp": 1796852899366,
   "steam": {
     "steamID64": "76561199103695244",
     "steamID": "Heck_43",
-    "onlineState": "offline",
-    "stateMessage": "Currently Offline",
+    "onlineState": "online",
+    "stateMessage": "Online",
     "currentGame": null,
     "avatar": "media/steam-avatar.jpg",
     "memberSince": "November 2, 2020",
@@ -15,28 +15,28 @@
     "badgesCount": 17,
     "recentGames": [
       {
+        "name": "Mouse X",
+        "appId": "4255580",
+        "link": "https://steamcommunity.com/app/4255580",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4255580/ff6ae8747fb300156077cbd41b349baa6a1eab86/capsule_184x69.jpg?t=1796413907",
+        "hours": "1.6 ч",
+        "sub": "запуск: Dec 9"
+      },
+      {
+        "name": "Casualties: Unknown",
+        "appId": "4576490",
+        "link": "https://steamcommunity.com/app/4576490",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4576490/4bd0ac964ae0f701937990ca144a08cd36e74f9e/capsule_184x69.jpg?t=1794232782",
+        "hours": "8 ч",
+        "sub": "запуск: Dec 9"
+      },
+      {
         "name": "Warhammer 40,000: Dawn of War - Soulstorm",
         "appId": "9450",
         "link": "https://steamcommunity.com/app/9450",
         "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/9450/capsule_184x69.jpg?t=1763648811",
         "hours": "0.8 ч",
         "sub": "запуск: Dec 8"
-      },
-      {
-        "name": "Mouse X",
-        "appId": "4255580",
-        "link": "https://steamcommunity.com/app/4255580",
-        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4255580/ff6ae8747fb300156077cbd41b349baa6a1eab86/capsule_184x69.jpg?t=1796413907",
-        "hours": "1.6 ч",
-        "sub": "запуск: Dec 8"
-      },
-      {
-        "name": "Insurgency: Sandstorm",
-        "appId": "581320",
-        "link": "https://steamcommunity.com/app/581320",
-        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/581320/a528a5c27d1a8eb3068dea3a10397e11b21ccbe6/capsule_184x69.jpg?t=1791994390",
-        "hours": "10.4 ч",
-        "sub": "запуск: Dec 6"
       },
       {
         "name": "Far Cry 6",
