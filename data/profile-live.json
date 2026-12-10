@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-09T21:48:19.366Z",
-  "timestamp": 1796852899366,
+  "lastUpdated": "2026-12-10T09:58:56.912Z",
+  "timestamp": 1796896736912,
   "steam": {
     "steamID64": "76561199103695244",
     "steamID": "Heck_43",
-    "onlineState": "online",
-    "stateMessage": "Online",
+    "onlineState": "offline",
+    "stateMessage": "Currently Offline",
     "currentGame": null,
     "avatar": "media/steam-avatar.jpg",
     "memberSince": "November 2, 2020",
@@ -18,7 +18,7 @@
         "name": "Mouse X",
         "appId": "4255580",
         "link": "https://steamcommunity.com/app/4255580",
-        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4255580/ff6ae8747fb300156077cbd41b349baa6a1eab86/capsule_184x69.jpg?t=1796413907",
+        "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4255580/ff6ae8747fb300156077cbd41b349baa6a1eab86/capsule_184x69.jpg?t=1796413907",
         "hours": "1.6 ч",
         "sub": "запуск: Dec 9"
       },
@@ -26,7 +26,7 @@
         "name": "Casualties: Unknown",
         "appId": "4576490",
         "link": "https://steamcommunity.com/app/4576490",
-        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4576490/4bd0ac964ae0f701937990ca144a08cd36e74f9e/capsule_184x69.jpg?t=1794232782",
+        "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4576490/4bd0ac964ae0f701937990ca144a08cd36e74f9e/capsule_184x69.jpg?t=1794232782",
         "hours": "8 ч",
         "sub": "запуск: Dec 9"
       },
@@ -34,7 +34,7 @@
         "name": "Warhammer 40,000: Dawn of War - Soulstorm",
         "appId": "9450",
         "link": "https://steamcommunity.com/app/9450",
-        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/9450/capsule_184x69.jpg?t=1763648811",
+        "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/9450/capsule_184x69.jpg?t=1763648811",
         "hours": "0.8 ч",
         "sub": "запуск: Dec 8"
       },
