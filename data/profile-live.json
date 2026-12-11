@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-11T03:02:00.222Z",
-  "timestamp": 1796958120222,
+  "lastUpdated": "2026-12-11T19:14:12.476Z",
+  "timestamp": 1797016452476,
   "steam": {
     "steamID64": "76561199103695244",
     "steamID": "Heck_43",
@@ -15,19 +15,19 @@
     "badgesCount": 17,
     "recentGames": [
       {
+        "name": "Casualties: Unknown",
+        "appId": "4576490",
+        "link": "https://steamcommunity.com/app/4576490",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4576490/4bd0ac964ae0f701937990ca144a08cd36e74f9e/capsule_184x69.jpg?t=1794232782",
+        "hours": "8.8 ч",
+        "sub": "запуск: Dec 11"
+      },
+      {
         "name": "Mouse X",
         "appId": "4255580",
         "link": "https://steamcommunity.com/app/4255580",
         "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4255580/ff6ae8747fb300156077cbd41b349baa6a1eab86/capsule_184x69.jpg?t=1796413907",
         "hours": "1.6 ч",
-        "sub": "запуск: Dec 9"
-      },
-      {
-        "name": "Casualties: Unknown",
-        "appId": "4576490",
-        "link": "https://steamcommunity.com/app/4576490",
-        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4576490/4bd0ac964ae0f701937990ca144a08cd36e74f9e/capsule_184x69.jpg?t=1794232782",
-        "hours": "8 ч",
         "sub": "запуск: Dec 9"
       },
       {
