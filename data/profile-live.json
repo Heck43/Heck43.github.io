@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-16T07:49:37.419Z",
-  "timestamp": 1797407377419,
+  "lastUpdated": "2026-12-16T18:26:03.854Z",
+  "timestamp": 1797445563854,
   "steam": {
     "steamID64": "76561199103695244",
     "steamID": "Heck_43",
-    "onlineState": "offline",
-    "stateMessage": "Currently Offline",
+    "onlineState": "online",
+    "stateMessage": "Online",
     "currentGame": null,
     "avatar": "media/steam-avatar.jpg",
     "memberSince": "November 2, 2020",
@@ -14,6 +14,14 @@
     "gamesCount": "135+",
     "badgesCount": 17,
     "recentGames": [
+      {
+        "name": "S.T.A.L.K.E.R.: Call of Pripyat",
+        "appId": "41700",
+        "link": "https://steamcommunity.com/app/41700",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/41700/capsule_184x69.jpg?t=1747756035",
+        "hours": "4.9 ч",
+        "sub": "запуск: Dec 16"
+      },
       {
         "name": "Wallpaper Engine",
         "appId": "431960",
@@ -28,14 +36,6 @@
         "link": "https://steamcommunity.com/app/1034060",
         "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1034060/capsule_184x69.jpg?t=1792665705",
         "hours": "0.2 ч",
-        "sub": "запуск: Dec 15"
-      },
-      {
-        "name": "HELLDIVERS™",
-        "appId": "394510",
-        "link": "https://steamcommunity.com/app/394510",
-        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/394510/capsule_184x69.jpg?t=1750950223",
-        "hours": "5.5 ч",
         "sub": "запуск: Dec 15"
       },
       {
