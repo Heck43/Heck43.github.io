@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-17T13:03:24.731Z",
-  "timestamp": 1797512604731,
+  "lastUpdated": "2026-12-17T18:18:27.677Z",
+  "timestamp": 1797531507677,
   "steam": {
     "steamID64": "76561199103695244",
     "steamID": "Heck_43",
-    "onlineState": "offline",
-    "stateMessage": "Currently Offline",
+    "onlineState": "online",
+    "stateMessage": "Online",
     "currentGame": null,
     "avatar": "media/steam-avatar.jpg",
     "memberSince": "November 2, 2020",
@@ -20,7 +20,7 @@
         "link": "https://steamcommunity.com/app/41700",
         "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/41700/capsule_184x69.jpg?t=1747756035",
         "hours": "4.9 ч",
-        "sub": "запуск: Dec 16"
+        "sub": "запуск: 16 Dec"
       },
       {
         "name": "Wallpaper Engine",
@@ -28,7 +28,7 @@
         "link": "https://steamcommunity.com/app/431960",
         "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/431960/capsule_184x69.jpg?t=1796771493",
         "hours": "22 ч",
-        "sub": "запуск: Dec 15"
+        "sub": "запуск: 15 Dec"
       },
       {
         "name": "Samosbor",
@@ -36,7 +36,7 @@
         "link": "https://steamcommunity.com/app/1034060",
         "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1034060/capsule_184x69.jpg?t=1792665705",
         "hours": "0.2 ч",
-        "sub": "запуск: Dec 15"
+        "sub": "запуск: 15 Dec"
       },
       {
         "name": "Far Cry 6",
