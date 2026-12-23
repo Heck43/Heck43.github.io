@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-23T06:37:23.245Z",
-  "timestamp": 1798007843245,
+  "lastUpdated": "2026-12-23T14:15:52.879Z",
+  "timestamp": 1798035352879,
   "steam": {
     "steamID64": "76561199103695244",
     "steamID": "Heck_43",
-    "onlineState": "offline",
-    "stateMessage": "Currently Offline",
-    "currentGame": null,
+    "onlineState": "in-game",
+    "stateMessage": "In-Game: Remnant II",
+    "currentGame": "Remnant II",
     "avatar": "media/steam-avatar.jpg",
     "memberSince": "November 2, 2020",
     "summary": "I'm just a regular gamer :3",
@@ -15,28 +15,28 @@
     "badgesCount": 17,
     "recentGames": [
       {
+        "name": "Remnant II",
+        "appId": "1282100",
+        "link": "https://steamcommunity.com/app/1282100",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1282100/capsule_184x69.jpg?t=1764659459",
+        "hours": "0.6 ч",
+        "sub": "в библиотеке"
+      },
+      {
+        "name": "Casualties: Unknown",
+        "appId": "4576490",
+        "link": "https://steamcommunity.com/app/4576490",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4576490/4bd0ac964ae0f701937990ca144a08cd36e74f9e/capsule_184x69.jpg?t=1794232782",
+        "hours": "9.5 ч",
+        "sub": "запуск: Dec 23"
+      },
+      {
         "name": "S.T.A.L.K.E.R.: Call of Pripyat",
         "appId": "41700",
         "link": "https://steamcommunity.com/app/41700",
         "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/41700/capsule_184x69.jpg?t=1747756035",
         "hours": "5 ч",
         "sub": "запуск: Dec 19"
-      },
-      {
-        "name": "Wallpaper Engine",
-        "appId": "431960",
-        "link": "https://steamcommunity.com/app/431960",
-        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/431960/capsule_184x69.jpg?t=1796771493",
-        "hours": "22 ч",
-        "sub": "запуск: Dec 18"
-      },
-      {
-        "name": "Samosbor",
-        "appId": "1034060",
-        "link": "https://steamcommunity.com/app/1034060",
-        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1034060/capsule_184x69.jpg?t=1792665705",
-        "hours": "0.2 ч",
-        "sub": "запуск: Dec 15"
       },
       {
         "name": "Far Cry 6",
