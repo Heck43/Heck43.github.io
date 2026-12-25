@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T16:42:24.686Z",
-  "timestamp": 1798216944686,
+  "lastUpdated": "2026-12-25T21:36:14.060Z",
+  "timestamp": 1798234574060,
   "steam": {
     "steamID64": "76561199103695244",
     "steamID": "Heck_43",
@@ -18,7 +18,7 @@
         "name": "Remnant II",
         "appId": "1282100",
         "link": "https://steamcommunity.com/app/1282100",
-        "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/capsule_184x69.jpg?t=1764659459",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1282100/capsule_184x69.jpg?t=1764659459",
         "hours": "1.7 ч",
         "sub": "запуск: Dec 23"
       },
@@ -26,7 +26,7 @@
         "name": "Casualties: Unknown",
         "appId": "4576490",
         "link": "https://steamcommunity.com/app/4576490",
-        "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4576490/4bd0ac964ae0f701937990ca144a08cd36e74f9e/capsule_184x69.jpg?t=1794232782",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4576490/4bd0ac964ae0f701937990ca144a08cd36e74f9e/capsule_184x69.jpg?t=1794232782",
         "hours": "9.5 ч",
         "sub": "запуск: Dec 23"
       },
@@ -34,7 +34,7 @@
         "name": "S.T.A.L.K.E.R.: Call of Pripyat",
         "appId": "41700",
         "link": "https://steamcommunity.com/app/41700",
-        "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/41700/capsule_184x69.jpg?t=1747756035",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/41700/capsule_184x69.jpg?t=1747756035",
         "hours": "5 ч",
         "sub": "запуск: Dec 19"
       },
