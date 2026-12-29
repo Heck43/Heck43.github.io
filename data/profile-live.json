@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-29T10:54:46.460Z",
-  "timestamp": 1798541686460,
+  "lastUpdated": "2026-12-29T18:19:56.917Z",
+  "timestamp": 1798568396917,
   "steam": {
     "steamID64": "76561199103695244",
     "steamID": "Heck_43",
@@ -14,6 +14,14 @@
     "gamesCount": "135+",
     "badgesCount": 17,
     "recentGames": [
+      {
+        "name": "Eximius: Seize the Frontline",
+        "appId": "505740",
+        "link": "https://steamcommunity.com/app/505740",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/505740/6214e3557e5ff32a1f1c2e1b0dbe2a961fca4db0/capsule_184x69.jpg?t=1761190232",
+        "hours": "0.4 ч",
+        "sub": "запуск: Dec 29"
+      },
       {
         "name": "Remnant II",
         "appId": "1282100",
@@ -29,14 +37,6 @@
         "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4576490/4bd0ac964ae0f701937990ca144a08cd36e74f9e/capsule_184x69.jpg?t=1794232782",
         "hours": "9.5 ч",
         "sub": "запуск: Dec 23"
-      },
-      {
-        "name": "S.T.A.L.K.E.R.: Call of Pripyat",
-        "appId": "41700",
-        "link": "https://steamcommunity.com/app/41700",
-        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/41700/capsule_184x69.jpg?t=1747756035",
-        "hours": "5 ч",
-        "sub": "запуск: Dec 19"
       },
       {
         "name": "Far Cry 6",
