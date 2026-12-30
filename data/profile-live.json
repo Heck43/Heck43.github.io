@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-30T03:45:23.617Z",
-  "timestamp": 1798602323617,
+  "lastUpdated": "2026-12-30T11:17:10.093Z",
+  "timestamp": 1798629430093,
   "steam": {
     "steamID64": "76561199103695244",
     "steamID": "Heck_43",
-    "onlineState": "offline",
-    "stateMessage": "Currently Offline",
-    "currentGame": null,
+    "onlineState": "in-game",
+    "stateMessage": "In-Game: Call to Arms",
+    "currentGame": "Call to Arms",
     "avatar": "media/steam-avatar.jpg",
     "memberSince": "November 2, 2020",
     "summary": "I'm just a regular gamer :3",
@@ -15,10 +15,18 @@
     "badgesCount": 17,
     "recentGames": [
       {
+        "name": "Call to Arms",
+        "appId": "302670",
+        "link": "https://steamcommunity.com/app/302670",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/302670/capsule_184x69.jpg?t=1755264771",
+        "hours": "10 ч",
+        "sub": "в библиотеке"
+      },
+      {
         "name": "Eximius: Seize the Frontline",
         "appId": "505740",
         "link": "https://steamcommunity.com/app/505740",
-        "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505740/6214e3557e5ff32a1f1c2e1b0dbe2a961fca4db0/capsule_184x69.jpg?t=1761190232",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/505740/6214e3557e5ff32a1f1c2e1b0dbe2a961fca4db0/capsule_184x69.jpg?t=1761190232",
         "hours": "0.4 ч",
         "sub": "запуск: Dec 29"
       },
@@ -26,16 +34,8 @@
         "name": "Remnant II",
         "appId": "1282100",
         "link": "https://steamcommunity.com/app/1282100",
-        "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/capsule_184x69.jpg?t=1764659459",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1282100/capsule_184x69.jpg?t=1764659459",
         "hours": "1.7 ч",
-        "sub": "запуск: Dec 23"
-      },
-      {
-        "name": "Casualties: Unknown",
-        "appId": "4576490",
-        "link": "https://steamcommunity.com/app/4576490",
-        "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4576490/4bd0ac964ae0f701937990ca144a08cd36e74f9e/capsule_184x69.jpg?t=1794232782",
-        "hours": "9.5 ч",
         "sub": "запуск: Dec 23"
       },
       {
