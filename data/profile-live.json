@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-31T03:55:34.723Z",
-  "timestamp": 1798689334723,
+  "lastUpdated": "2026-12-31T11:43:03.161Z",
+  "timestamp": 1798717383161,
   "steam": {
     "steamID64": "76561199103695244",
     "steamID": "Heck_43",
-    "onlineState": "offline",
-    "stateMessage": "Currently Offline",
+    "onlineState": "online",
+    "stateMessage": "Online",
     "currentGame": null,
     "avatar": "media/steam-avatar.jpg",
     "memberSince": "November 2, 2020",
@@ -18,7 +18,7 @@
         "name": "Call to Arms",
         "appId": "302670",
         "link": "https://steamcommunity.com/app/302670",
-        "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/302670/capsule_184x69.jpg?t=1755264771",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/302670/capsule_184x69.jpg?t=1755264771",
         "hours": "11.8 ч",
         "sub": "запуск: Dec 30"
       },
@@ -26,7 +26,7 @@
         "name": "Eximius: Seize the Frontline",
         "appId": "505740",
         "link": "https://steamcommunity.com/app/505740",
-        "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505740/6214e3557e5ff32a1f1c2e1b0dbe2a961fca4db0/capsule_184x69.jpg?t=1761190232",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/505740/6214e3557e5ff32a1f1c2e1b0dbe2a961fca4db0/capsule_184x69.jpg?t=1761190232",
         "hours": "0.4 ч",
         "sub": "запуск: Dec 29"
       },
@@ -34,7 +34,7 @@
         "name": "Remnant II",
         "appId": "1282100",
         "link": "https://steamcommunity.com/app/1282100",
-        "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/capsule_184x69.jpg?t=1764659459",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1282100/capsule_184x69.jpg?t=1764659459",
         "hours": "1.7 ч",
         "sub": "запуск: Dec 23"
       },
