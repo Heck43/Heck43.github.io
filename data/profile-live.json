@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-01T15:17:53.327Z",
-  "timestamp": 1798816673327,
+  "lastUpdated": "2027-01-01T21:42:49.676Z",
+  "timestamp": 1798839769676,
   "steam": {
     "steamID64": "76561199103695244",
     "steamID": "Heck_43",
@@ -18,15 +18,15 @@
         "name": "Call to Arms - Gates of Hell: Ostfront",
         "appId": "400750",
         "link": "https://steamcommunity.com/app/400750",
-        "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400750/518ba193aa22508abb7271d972098bbbc4f9a8d4/capsule_184x69.jpg?t=1793359453",
-        "hours": "1.1 ч",
-        "sub": "запуск: Dec 31"
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/400750/518ba193aa22508abb7271d972098bbbc4f9a8d4/capsule_184x69.jpg?t=1793359453",
+        "hours": "5.4 ч",
+        "sub": "запуск: Jan 1"
       },
       {
         "name": "Call to Arms",
         "appId": "302670",
         "link": "https://steamcommunity.com/app/302670",
-        "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/302670/capsule_184x69.jpg?t=1755264771",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/302670/capsule_184x69.jpg?t=1755264771",
         "hours": "11.8 ч",
         "sub": "запуск: Dec 30"
       },
@@ -34,7 +34,7 @@
         "name": "Eximius: Seize the Frontline",
         "appId": "505740",
         "link": "https://steamcommunity.com/app/505740",
-        "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505740/6214e3557e5ff32a1f1c2e1b0dbe2a961fca4db0/capsule_184x69.jpg?t=1761190232",
+        "icon": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/505740/6214e3557e5ff32a1f1c2e1b0dbe2a961fca4db0/capsule_184x69.jpg?t=1761190232",
         "hours": "0.4 ч",
         "sub": "запуск: Dec 29"
       },
